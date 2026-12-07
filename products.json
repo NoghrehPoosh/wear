@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "id": 1,
+  "cat": "skirt",
+  "name": "تست",
+  "img": "images/p1.jpg",
+  "price": 1,
+  "old": 0,
+  "colors": [],
+  "sizes": [],
+  "desc": "",
+  "fabric": "",
+  "amazing": false
+ }
+]
