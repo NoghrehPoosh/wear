@@ -1,15 +1,809 @@
 [
  {
   "id": 1,
-  "cat": "skirt",
-  "name": "تست",
+  "cat": "blouse",
+  "name": "آستین بلند باکسی",
   "img": "images/p1.jpg",
-  "price": 1,
+  "price": 0,
   "old": 0,
-  "colors": [],
-  "sizes": [],
+  "colors": [
+   "۵‌ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "بافت",
   "desc": "",
-  "fabric": "",
+  "amazing": false
+ },
+ {
+  "id": 2,
+  "cat": "shalwar",
+  "name": "شلوار خانگی",
+  "img": "images/p2.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "فانریپ اعلا",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 3,
+  "cat": "men",
+  "name": "بلوز مردانه یقه هفت",
+  "img": "images/p3.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "فری سایز",
+   "XL"
+  ],
+  "fabric": "بافت",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 4,
+  "cat": "men",
+  "name": "بلوز مردانه یقه گرد",
+  "img": "images/p4.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "فری سایز",
+   "XL"
+  ],
+  "fabric": "بافت",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 5,
+  "cat": "shalwar",
+  "name": "تیشرت شلوار طرحدار",
+  "img": "images/p5.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ طرح"
+  ],
+  "sizes": [
+   "فری سایز",
+   "42",
+   "48"
+  ],
+  "fabric": "گیاهی",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 6,
+  "cat": "blouse",
+  "name": "بلوز آستین سه ربع",
+  "img": "images/p6.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "کرپ",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 7,
+  "cat": "blouse",
+  "name": "بلوز آستین بلند",
+  "img": "images/p7.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۷ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "مخمل",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 8,
+  "cat": "men",
+  "name": "بلوز مردانه نیم زیپ",
+  "img": "images/p8.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "fabric": "سلانیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 9,
+  "cat": "men",
+  "name": "بلوز مردانه نیم زیپ یقه دار",
+  "img": "images/p9.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "fabric": "سلانیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 10,
+  "cat": "blouse",
+  "name": "ژیله ژاکت زنانه گلدوزی",
+  "img": "images/p10.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "فری سایز"
+  ],
+  "fabric": "بافت",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 11,
+  "cat": "men",
+  "name": "ژاکت مردانه جیبدار",
+  "img": "images/p11.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "fabric": "سلانیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 12,
+  "cat": "shalwar",
+  "name": "شلوار اسلش زنانه",
+  "img": "images/p12.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "مشکی"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "گلکسی",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 13,
+  "cat": "shalwar",
+  "name": "شلوار اسلش زنانه",
+  "img": "images/p13.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "گلکسی",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 14,
+  "cat": "shalwar",
+  "name": "شلوار اسلش زنانه جاگر",
+  "img": "images/p14.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "گلکسی",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 15,
+  "cat": "blouse",
+  "name": "بلوز بافت زنانه طرحدار",
+  "img": "images/p15.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۱۰ رنگ"
+  ],
+  "sizes": [
+   "44",
+   "48"
+  ],
+  "fabric": "اکریلیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 16,
+  "cat": "blouse",
+  "name": "بلوز بافت زنانه طرحدار",
+  "img": "images/p16.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۵ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "بافت",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 17,
+  "cat": "blouse",
+  "name": "بلوز بافت زنانه گلدوزی",
+  "img": "images/p17.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۵ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "بافت",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 18,
+  "cat": "blouse",
+  "name": "بلوز یقه گرد زنانه",
+  "img": "images/p18.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۴ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "دورس",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 19,
+  "cat": "blouse",
+  "name": "بلوز یقه دار نیم زیپ زنانه",
+  "img": "images/p19.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۴ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "دورس",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 20,
+  "cat": "blouse",
+  "name": "هودی کلاه دار زنانه",
+  "img": "images/p20.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۴ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "دورس",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 21,
+  "cat": "blouse",
+  "name": "هودی کلاه دار یقه ایستاده زنانه",
+  "img": "images/p21.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۴ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "دورس",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 22,
+  "cat": "blouse",
+  "name": "بلوز یقه گرد زنانه",
+  "img": "images/p22.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۴ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "فوتر",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 23,
+  "cat": "men",
+  "name": "ژیله مردانه طرحدار",
+  "img": "images/p23.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "فری سایز",
+   "XL"
+  ],
+  "fabric": "اکریلیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 24,
+  "cat": "men",
+  "name": "ژیله ژاکت مردانه طرحدار",
+  "img": "images/p24.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "فری سایز",
+   "XL"
+  ],
+  "fabric": "اکریلیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 25,
+  "cat": "men",
+  "name": "ژاکت مردانه طرحدار",
+  "img": "images/p25.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "فری سایز",
+   "XL"
+  ],
+  "fabric": "اکریلیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 26,
+  "cat": "men",
+  "name": "تمام زیپ مردانه طرحدار",
+  "img": "images/p26.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "فری سایز",
+   "XL"
+  ],
+  "fabric": "اکریلیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 27,
+  "cat": "blouse",
+  "name": "ژیله ژاکت زنانه",
+  "img": "images/p27.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "فری سایز"
+  ],
+  "fabric": "اکریلیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 28,
+  "cat": "blouse",
+  "name": "بلوز کراپ یقه دار زنانه",
+  "img": "images/p28.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۵ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "اکریلیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 29,
+  "cat": "blouse",
+  "name": "ژاکت زنانه کبریتی",
+  "img": "images/p29.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "فری سایز"
+  ],
+  "fabric": "اکریلیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 30,
+  "cat": "blouse",
+  "name": "بلوز زنانه چاپی",
+  "img": "images/p30.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۱۰ رنگ"
+  ],
+  "sizes": [
+   "44",
+   "48"
+  ],
+  "fabric": "مرینوس",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 31,
+  "cat": "blouse",
+  "name": "بلوز زنانه گلدوزی",
+  "img": "images/p31.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۱۰ رنگ"
+  ],
+  "sizes": [
+   "44",
+   "48"
+  ],
+  "fabric": "مرینوس",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 32,
+  "cat": "men",
+  "name": "بلوز مردانه یقه گرد",
+  "img": "images/p32.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "2XL",
+   "3XL",
+   "4XL"
+  ],
+  "fabric": "سلانیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 33,
+  "cat": "blouse",
+  "name": "تونیک زنانه چاپی",
+  "img": "images/p33.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۴ رنگ"
+  ],
+  "sizes": [
+   "44",
+   "48"
+  ],
+  "fabric": "بیسکویتی",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 34,
+  "cat": "shalwar",
+  "name": "شلوار پلنگی",
+  "img": "images/p34.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۴ رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "fabric": "تنسل کجراه",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 35,
+  "cat": "shalwar",
+  "name": "شلوار پلیسه",
+  "img": "images/p35.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۳ رنگ"
+  ],
+  "sizes": [
+   "44",
+   "48"
+  ],
+  "fabric": "بارکدی",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 36,
+  "cat": "men",
+  "name": "بلوز مردانه یقه گرد",
+  "img": "images/p36.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "L"
+  ],
+  "fabric": "المیرا",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 37,
+  "cat": "men",
+  "name": "بلوز مردانه یقه گرد",
+  "img": "images/p37.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۸ رنگ"
+  ],
+  "sizes": [
+   "XL"
+  ],
+  "fabric": "پنبه",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 38,
+  "cat": "men",
+  "name": "بلوز تمام زیپ مردانه",
+  "img": "images/p38.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "fabric": "کارن",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 39,
+  "cat": "men",
+  "name": "بلوز یقه ارشال نیم زیپ مردانه",
+  "img": "images/p39.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "fabric": "جودون",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 40,
+  "cat": "men",
+  "name": "ژاکت مردانه جیبدار ساده",
+  "img": "images/p40.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۸ رنگ"
+  ],
+  "sizes": [
+   "XL"
+  ],
+  "fabric": "پنبه",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 41,
+  "cat": "men",
+  "name": "بلوز یقه گرد مردانه ساده",
+  "img": "images/p41.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۸ رنگ"
+  ],
+  "sizes": [
+   "XL"
+  ],
+  "fabric": "پنبه",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 42,
+  "cat": "men",
+  "name": "بلوز مردانه یقه هفت",
+  "img": "images/p42.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۶ رنگ"
+  ],
+  "sizes": [
+   "L"
+  ],
+  "fabric": "اکریلیک",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 43,
+  "cat": "men",
+  "name": "بلوز یقه هفت ساده مردانه",
+  "img": "images/p43.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۸ رنگ"
+  ],
+  "sizes": [
+   "XL",
+   "L"
+  ],
+  "fabric": "بافت پنبه",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 44,
+  "cat": "men",
+  "name": "بلوز یقه گرد ساده مردانه",
+  "img": "images/p44.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "۸ رنگ"
+  ],
+  "sizes": [
+   "L"
+  ],
+  "fabric": "بافت پنبه",
+  "desc": "",
+  "amazing": false
+ },
+ {
+  "id": 45,
+  "cat": "set",
+  "name": "بلوز آستین سه ربع نیم کلوش و شلوار تک و بصورت ست",
+  "img": "images/p45.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "قهوه ای تک"
+  ],
+  "sizes": [
+   "44",
+   "50"
+  ],
+  "fabric": "پارچه تینو پلنگی",
+  "desc": "",
   "amazing": false
  }
 ]
