@@ -841,5 +841,59 @@
   "desc": "",
   "fabric": "پارچه تینو پلنگی",
   "amazing": false
+ },
+ {
+  "id": 48,
+  "cat": "shalwar",
+  "name": "شلوار اسلش زنانه",
+  "img": "images/p48.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "مشکی"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "desc": "",
+  "fabric": "گلکسی",
+  "amazing": false
+ },
+ {
+  "id": 49,
+  "cat": "shalwar",
+  "name": "شلوار اسلش زنانه",
+  "img": "images/p49.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "6 رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "desc": "",
+  "fabric": "گلکسی",
+  "amazing": false
+ },
+ {
+  "id": 50,
+  "cat": "shalwar",
+  "name": "شلوار اسلش زنانه جاگر",
+  "img": "images/p50.jpg",
+  "price": 0,
+  "old": 0,
+  "colors": [
+   "6 رنگ"
+  ],
+  "sizes": [
+   "42",
+   "48"
+  ],
+  "desc": "",
+  "fabric": "گلکسی",
+  "amazing": false
  }
 ]
